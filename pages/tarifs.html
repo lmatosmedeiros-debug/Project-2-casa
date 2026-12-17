@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Découvrez les tarifs AiRT DE FAMILLE et choisissez votre formule pour réserver votre visite à Lyon."
+    />
+
+    <title>Tarifs | AiRT DE FAMILLE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700;800;900&family=Permanent+Marker&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/normalize.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/tarifs.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="../index.html" class="logo"> AiRT—DE<br />FAMILLE </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+      <label for="menu-toggle" class="menu-button" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="navigation" aria-label="Navigation principale">
+        <a href="../index.html" class="nav-link"> Accueil </a>
+
+        <a href="tarifs.html" class="nav-link active" aria-current="page">
+          Billetterie
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="tarifs-heading">
+        <h1>TARIFS</h1>
+
+        <div class="damier">
+          <img src="../assets/Bande damier.png" alt="" />
+        </div>
+      </section>
+
+      <section class="ticket-section">
+        <div class="ticket-intro">
+          <h2>TROIS FAÇONS DE VISITER</h2>
+
+          <p>
+            Cette année, choisissez le rythme qui vous convient : créneau
+            coupe-file, billet libre sans date, ou vendredi à 6€.
+          </p>
+        </div>
+
+        <div class="ticket-list">
+          <details class="ticket-card ticket-yellow" open>
+            <summary class="ticket-summary">
+              <div class="ticket-info">
+                <span class="ticket-tag">COUPE-FILE</span>
+
+                <h3>BILLET EXPO – AVEC CRÉNEAU</h3>
+              </div>
+
+              <div class="ticket-price">
+                <strong>12€</strong>
+                <span class="ticket-toggle" aria-hidden="true"></span>
+              </div>
+            </summary>
+
+            <div class="ticket-description">
+              <p>
+                Évitez l'attente : choisissez votre date et votre heure de
+                visite.
+              </p>
+
+              <a href="#reservation"> RÉSERVER UN CRÉNEAU → </a>
+            </div>
+          </details>
+
+          <details class="ticket-card">
+            <summary class="ticket-summary">
+              <div class="ticket-info">
+                <span class="ticket-tag">LIBRE</span>
+
+                <h3>BILLET EXPO – NON DATÉ</h3>
+              </div>
+
+              <div class="ticket-price">
+                <strong>12€</strong>
+                <span class="ticket-toggle" aria-hidden="true"></span>
+              </div>
+            </summary>
+
+            <div class="ticket-description">
+              <p>Profitez d'un billet libre sans date de réservation.</p>
+
+              <a href="#reservation"> RÉSERVER UN BILLET → </a>
+            </div>
+          </details>
+
+          <details class="ticket-card ticket-blue">
+            <summary class="ticket-summary">
+              <div class="ticket-info">
+                <span class="ticket-tag">PROMO</span>
+
+                <h3>VENDREDI PRIX MINI</h3>
+              </div>
+
+              <div class="ticket-price">
+                <s>12€</s>
+                <strong>6€</strong>
+                <span class="ticket-toggle" aria-hidden="true"></span>
+              </div>
+            </summary>
+
+            <div class="ticket-description">
+              <p>Découvrez l'exposition à prix réduit le vendredi.</p>
+
+              <a href="#reservation"> RÉSERVER UN BILLET → </a>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="reservation" id="reservation">
+        <div class="reservation-container">
+          <div class="reservation-heading">
+            <h2>RÉSERVEZ VOTRE VISITE</h2>
+
+            <p>
+              Choisissez votre formule, vos billets et votre créneau. Les champs
+              marqués d'un * sont obligatoires.
+            </p>
+          </div>
+
+          <form class="reservation-form">
+            <fieldset class="form-section">
+              <legend>1. VOTRE FORMULE</legend>
+
+              <div class="formula-options">
+                <label class="formula-option">
+                  <input
+                    type="radio"
+                    name="formula"
+                    value="creneau"
+                    checked
+                    required
+                  />
+
+                  <span>Billet Expo – avec créneau</span>
+                </label>
+
+                <label class="formula-option">
+                  <input type="radio" name="formula" value="libre" />
+
+                  <span>Billet Expo – non daté</span>
+                </label>
+
+                <label class="formula-option">
+                  <input type="radio" name="formula" value="vendredi" />
+
+                  <span>Vendredi prix mini</span>
+                </label>
+              </div>
+
+              <div class="date-options">
+                <div class="form-group">
+                  <label for="visit-date"> Date de visite * </label>
+
+                  <input
+                    type="date"
+                    id="visit-date"
+                    name="visit-date"
+                    value="2026-12-20"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="visit-time"> Créneau horaire * </label>
+
+                  <select id="visit-time" name="visit-time" required>
+                    <option value="14h00-15h00">14h00 – 15h00</option>
+
+                    <option value="15h00-16h00">15h00 – 16h00</option>
+
+                    <option value="16h00-17h00">16h00 – 17h00</option>
+
+                    <option value="17h00-18h00">17h00 – 18h00</option>
+                  </select>
+
+                  <small>
+                    Coupe-file : présentez-vous à l'heure choisie.
+                  </small>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section">
+              <legend>2. VOS BILLETS</legend>
+
+              <div class="quantity-options">
+                <div class="form-group">
+                  <label for="quantity-creneau">
+                    Billet Expo – avec créneau – 12€
+                  </label>
+
+                  <input
+                    type="number"
+                    id="quantity-creneau"
+                    name="quantity-creneau"
+                    min="0"
+                    value="2"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="quantity-libre">
+                    Billet Expo – non daté – 12€
+                  </label>
+
+                  <input
+                    type="number"
+                    id="quantity-libre"
+                    name="quantity-libre"
+                    min="0"
+                    value="0"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="quantity-vendredi">
+                    Vendredi prix mini – 6€
+                  </label>
+
+                  <input
+                    type="number"
+                    id="quantity-vendredi"
+                    name="quantity-vendredi"
+                    min="0"
+                    value="1"
+                  />
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section">
+              <legend>3. VOS COORDONNÉES</legend>
+
+              <div class="contact-options">
+                <div class="form-group">
+                  <label for="last-name">Nom *</label>
+
+                  <input
+                    type="text"
+                    id="last-name"
+                    name="last-name"
+                    placeholder="Dupont"
+                    autocomplete="family-name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="first-name">Prénom *</label>
+
+                  <input
+                    type="text"
+                    id="first-name"
+                    name="first-name"
+                    placeholder="Marie"
+                    autocomplete="given-name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Adresse e-mail *</label>
+
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="marie.dupont@email.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="phone"> Téléphone (facultatif) </label>
+
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="06 12 34 56 78"
+                    autocomplete="tel"
+                  />
+                </div>
+              </div>
+
+              <div class="checkbox-options">
+                <label>
+                  <input type="checkbox" name="conditions" required />
+
+                  <span> J'accepte les conditions générales de vente * </span>
+                </label>
+
+                <label>
+                  <input type="checkbox" name="newsletter" />
+
+                  <span>
+                    Je souhaite recevoir la newsletter AiRT DE FAMILLE et les
+                    actualités d'omart
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- TOTAL ET VALIDATION -->
+            <div class="reservation-bottom">
+              <p class="total-price">
+                Total estimé :
+                <output name="total">30€</output>
+              </p>
+
+              <button type="submit" class="button button-black">
+                JE RÉSERVE MA VISITE !
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-newsletter">
+          <a href="../index.html" class="footer-logo"> AiRT—DE<br />FAMILLE </a>
+
+          <p class="footer-date">DU 19 SEPTEMBRE 2026 AU 3 JANVIER 2027</p>
+
+          <form class="newsletter-form">
+            <label for="newsletter-email"> Votre adresse e-mail </label>
+
+            <input
+              type="email"
+              id="newsletter-email"
+              name="newsletter-email"
+              placeholder="Votre adresse e-mail"
+              required
+            />
+
+            <label class="newsletter-checkbox">
+              <input type="checkbox" required />
+
+              Je souhaite aussi recevoir les actualités d'omart, l'organisateur
+              du festival, qui anime un lieu artistique toute l'année !
+            </label>
+
+            <button type="submit" class="button button-yellow">
+              JE M'INSCRIS À LA NEWSLETTER
+            </button>
+          </form>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3>LE FESTIVAL</h3>
+
+            <a href="../index.html#exposition">LA COLLECTE D'OBJETS</a>
+            <a href="../index.html#exposition">L'ÉDITION 2026</a>
+            <a href="../index.html#artistes">LES ARTISTES</a>
+            <a href="../index.html#exposition">L'HISTOIRE</a>
+            <a href="../index.html#exposition">NOS ENGAGEMENTS</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>VISITER</h3>
+
+            <a href="tarifs.html">TARIFS</a>
+            <a href="../index.html#visite">HORAIRES & ACCÈS</a>
+            <a href="../index.html#visite">EN FAMILLE</a>
+            <a href="../index.html#agenda">FOOD & DRINK</a>
+            <a href="../index.html#agenda">SHOP</a>
+            <a href="../index.html#agenda">GROUPES & SCOLAIRES</a>
+            <a href="tarifs.html">FAQ</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>VOUS ÊTES</h3>
+
+            <a href="#">UN ENSEIGNANT OU ANIMATEUR DU CHAMP SOCIAL</a>
+            <a href="#">UNE ENTREPRISE</a>
+            <a href="#">EN FAMILLE</a>
+          </div>
+        </div>
+
+        <div class="footer-actions">
+          <a href="mailto:contact@airdefamille.fr" class="button button-yellow">
+            CONTACT
+          </a>
+
+          <a href="#" class="button button-outline"> PRESSE </a>
+
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="TikTok">TT</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+            <a href="#" aria-label="WhatsApp">WA</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© AIRT DE FAMILLE / 2026</p>
+
+          <a href="#">Mentions légales</a>
+
+          <span>Site web créé par metromoni</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
