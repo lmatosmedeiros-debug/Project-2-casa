@@ -54,7 +54,7 @@ p {
 }
 
 a {
-  color: inherit;
+  color: white;
   text-decoration: none;
 }
 
@@ -383,9 +383,8 @@ ul {
 
   .nav-link.active {
     color: var(--noir);
-    text-decoration: underline;
-    text-underline-offset: 4px;
   }
+
   .colorbg {
     background-color: #000000;
     color: #f4f4f4;
